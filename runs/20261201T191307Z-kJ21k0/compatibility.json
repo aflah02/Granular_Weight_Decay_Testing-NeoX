@@ -1,0 +1,8 @@
+{
+  "equal_shape_swap_rejected": "PASS",
+  "finetune_with_new_policy": "PASS",
+  "model_only_with_new_policy": "PASS",
+  "legacy_default": "PASS",
+  "legacy_zero": "PASS",
+  "legacy_input_embeddings": "PASS"
+}

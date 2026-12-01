@@ -1,0 +1,29 @@
+{
+  "loss": 6.292601108551025,
+  "changed": [
+    "tied_modules.embed.word_embeddings.weight",
+    "3.input_layernorm.weight",
+    "3.input_layernorm.bias",
+    "3.attention.query_key_value.weight",
+    "3.attention.query_key_value.bias",
+    "3.attention.dense.weight",
+    "3.attention.dense.bias",
+    "3.post_attention_layernorm.weight",
+    "3.post_attention_layernorm.bias",
+    "3.mlp.linear1.weight",
+    "3.mlp.linear1.bias",
+    "3.mlp.linear2.weight",
+    "3.mlp.linear2.bias",
+    "5.norm.weight",
+    "5.norm.bias"
+  ],
+  "param_groups": [
+    14,
+    1
+  ],
+  "master_group_sizes": [
+    14,
+    1
+  ],
+  "state_entries": 15
+}

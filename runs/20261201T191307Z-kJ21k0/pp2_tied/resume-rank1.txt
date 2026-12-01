@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 145, in compare
+    try: torch.testing.assert_close(x,y,rtol=0 if exact else 3e-5,atol=0 if exact else 3e-7)
+  File "/usr/local/lib/python3.10/dist-packages/torch/testing/_comparison.py", line 1520, in assert_close
+    raise error_metas[0].to_error(msg)
+AssertionError: Tensor-likes are not equal!
+
+Mismatched elements: 32768 / 32768 (100.0%)
+Greatest absolute difference: 3.337860107421875e-05 at index (244, 8)
+Greatest relative difference: 0.00040005912887863815 at index (408, 49)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 226, in main
+    run(name,phase)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 199, in run
+    compare(ref["before"],snapshot(eng))
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 143, in compare
+    if isinstance(x,dict): compare(x,y,exact)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 146, in compare
+    except AssertionError as e: raise AssertionError(f"{k}: {e}") from e
+AssertionError: tied_modules.embed.position_embeddings.weight: Tensor-likes are not equal!
+
+Mismatched elements: 32768 / 32768 (100.0%)
+Greatest absolute difference: 3.337860107421875e-05 at index (244, 8)
+Greatest relative difference: 0.00040005912887863815 at index (408, 49)
+

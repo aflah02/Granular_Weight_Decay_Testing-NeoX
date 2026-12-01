@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 214, in main
+    run(name,phase)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 180, in run
+    eng,opt,sched=setup(name,a)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 120, in setup
+    return training.setup_model_and_optimizer(args,iteration=1 if args.load else None)[:3]
+  File "/tmp/weight-decay-tRTn4c/megatron/training.py", line 1225, in setup_model_and_optimizer
+    neox_args.iteration = load_checkpoint(
+  File "/tmp/weight-decay-tRTn4c/megatron/checkpointing.py", line 414, in load_checkpoint
+    checkpoint_name, state_dict = model.load_checkpoint(
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/engine.py", line 2938, in load_checkpoint
+    load_path, client_states = self._load_checkpoint(load_dir,
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/engine.py", line 2988, in _load_checkpoint
+    sd_loader = SDLoaderFactory.get_sd_loader(ckpt_list, checkpoint_engine=self.checkpoint_engine)
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/state_dict_factory.py", line 43, in get_sd_loader
+    return MegatronSDLoader(ckpt_list, version, checkpoint_engine)
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/state_dict_factory.py", line 193, in __init__
+    super().__init__(ckpt_list, version, checkpoint_engine)
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/state_dict_factory.py", line 55, in __init__
+    self.check_ckpt_list()
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/state_dict_factory.py", line 168, in check_ckpt_list
+    assert len(self.ckpt_list) > 0
+AssertionError
+

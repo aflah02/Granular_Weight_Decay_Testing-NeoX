@@ -1,0 +1,66 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-8.0.0, pluggy-1.4.0 -- /usr/bin/python
+hypothesis profile 'default' -> database=DirectoryBasedExampleDatabase('/tmp/weight-decay-zXB4VS/.hypothesis/examples')
+rootdir: /tmp/weight-decay-zXB4VS
+configfile: tests/pytest.ini
+plugins: shard-0.1.2, hypothesis-5.35.1, flakefinder-1.1.0, xdist-3.5.0, rerunfailures-13.0, xdoctest-1.0.2
+collecting ... collected 37 items
+Running 37 items in this shard: tests/unit/test_weight_decay_exclude.py::test_validation[overrides0-None], tests/unit/test_weight_decay_exclude.py::test_validation[overrides1-None], tests/unit/test_weight_decay_exclude.py::test_validation[overrides2-None], tests/unit/test_weight_decay_exclude.py::test_validation[overrides3-None], tests/unit/test_weight_decay_exclude.py::test_validation[overrides4-None], tests/unit/test_weight_decay_exclude.py::test_validation[overrides5-None], tests/unit/test_weight_decay_exclude.py::test_validation[overrides6-Unknown], tests/unit/test_weight_decay_exclude.py::test_validation[overrides7-is 0], tests/unit/test_weight_decay_exclude.py::test_validation[overrides8-is 0], tests/unit/test_weight_decay_exclude.py::test_validation[overrides9-is 0], tests/unit/test_weight_decay_exclude.py::test_validation[overrides10-tied embeddings], tests/unit/test_weight_decay_exclude.py::test_validation[overrides11-tied embeddings], tests/unit/test_weight_decay_exclude.py::test_validation[overrides12-pos_emb], tests/unit/test_weight_decay_exclude.py::test_validation[overrides13-moe_num_experts], tests/unit/test_weight_decay_exclude.py::test_grouping[exclude0-decayed0], tests/unit/test_weight_decay_exclude.py::test_grouping[exclude1-decayed1], tests/unit/test_weight_decay_exclude.py::test_grouping[exclude2-decayed2], tests/unit/test_weight_decay_exclude.py::test_grouping[exclude3-decayed3], tests/unit/test_weight_decay_exclude.py::test_grouping[exclude4-decayed4], tests/unit/test_weight_decay_exclude.py::test_grouping[exclude5-decayed5], tests/unit/test_weight_decay_exclude.py::test_zero_weight_decay_returns_one_group, tests/unit/test_weight_decay_exclude.py::test_logs_group_sizes, tests/unit/test_weight_decay_exclude.py::test_fused_mlp_optimizer_update[SGD-exclude0-exempt0], tests/unit/test_weight_decay_exclude.py::test_fused_mlp_optimizer_update[SGD-exclude1-exempt1], tests/unit/test_weight_decay_exclude.py::test_fused_mlp_optimizer_update[SGD-exclude2-exempt2], tests/unit/test_weight_decay_exclude.py::test_fused_mlp_optimizer_update[SM3-exclude0-exempt0], tests/unit/test_weight_decay_exclude.py::test_fused_mlp_optimizer_update[SM3-exclude1-exempt1], tests/unit/test_weight_decay_exclude.py::test_fused_mlp_optimizer_update[SM3-exclude2-exempt2], tests/unit/test_weight_decay_exclude.py::test_dummy_optimizer_accepts_fully_exempt_pipeline_stage, tests/unit/test_weight_decay_exclude.py::test_checkpoint_resume_checks_exclusions, tests/unit/test_weight_decay_exclude.py::test_router_uses_selected_policy[SinkhornRouter], tests/unit/test_weight_decay_exclude.py::test_router_uses_selected_policy[TopKTokenChoiceRouter], tests/unit/test_weight_decay_exclude.py::test_model_exempts_listed_groups[untied], tests/unit/test_weight_decay_exclude.py::test_model_exempts_listed_groups[tied-pipeline], tests/unit/test_weight_decay_exclude.py::test_model_exempts_listed_groups[mup], tests/unit/test_weight_decay_exclude.py::test_model_exempts_listed_groups[rpe], tests/unit/test_parameterization.py::test_logit_change_transfers_across_width_and_depth
+
+tests/unit/test_weight_decay_exclude.py::test_validation[overrides0-None] PASSED [  2%]
+tests/unit/test_weight_decay_exclude.py::test_validation[overrides1-None] PASSED [  5%]
+tests/unit/test_weight_decay_exclude.py::test_validation[overrides2-None] PASSED [  8%]
+tests/unit/test_weight_decay_exclude.py::test_validation[overrides3-None] PASSED [ 10%]
+tests/unit/test_weight_decay_exclude.py::test_validation[overrides4-None] PASSED [ 13%]
+tests/unit/test_weight_decay_exclude.py::test_validation[overrides5-None] PASSED [ 16%]
+tests/unit/test_weight_decay_exclude.py::test_validation[overrides6-Unknown] PASSED [ 18%]
+tests/unit/test_weight_decay_exclude.py::test_validation[overrides7-is 0] PASSED [ 21%]
+tests/unit/test_weight_decay_exclude.py::test_validation[overrides8-is 0] PASSED [ 24%]
+tests/unit/test_weight_decay_exclude.py::test_validation[overrides9-is 0] PASSED [ 27%]
+tests/unit/test_weight_decay_exclude.py::test_validation[overrides10-tied embeddings] PASSED [ 29%]
+tests/unit/test_weight_decay_exclude.py::test_validation[overrides11-tied embeddings] PASSED [ 32%]
+tests/unit/test_weight_decay_exclude.py::test_validation[overrides12-pos_emb] PASSED [ 35%]
+tests/unit/test_weight_decay_exclude.py::test_validation[overrides13-moe_num_experts] PASSED [ 37%]
+tests/unit/test_weight_decay_exclude.py::test_grouping[exclude0-decayed0] PASSED [ 40%]
+tests/unit/test_weight_decay_exclude.py::test_grouping[exclude1-decayed1] PASSED [ 43%]
+tests/unit/test_weight_decay_exclude.py::test_grouping[exclude2-decayed2] PASSED [ 45%]
+tests/unit/test_weight_decay_exclude.py::test_grouping[exclude3-decayed3] PASSED [ 48%]
+tests/unit/test_weight_decay_exclude.py::test_grouping[exclude4-decayed4] PASSED [ 51%]
+tests/unit/test_weight_decay_exclude.py::test_grouping[exclude5-decayed5] PASSED [ 54%]
+tests/unit/test_weight_decay_exclude.py::test_zero_weight_decay_returns_one_group PASSED [ 56%]
+tests/unit/test_weight_decay_exclude.py::test_logs_group_sizes PASSED    [ 59%]
+tests/unit/test_weight_decay_exclude.py::test_fused_mlp_optimizer_update[SGD-exclude0-exempt0] PASSED [ 62%]
+tests/unit/test_weight_decay_exclude.py::test_fused_mlp_optimizer_update[SGD-exclude1-exempt1] PASSED [ 64%]
+tests/unit/test_weight_decay_exclude.py::test_fused_mlp_optimizer_update[SGD-exclude2-exempt2] PASSED [ 67%]
+tests/unit/test_weight_decay_exclude.py::test_fused_mlp_optimizer_update[SM3-exclude0-exempt0] PASSED [ 70%]
+tests/unit/test_weight_decay_exclude.py::test_fused_mlp_optimizer_update[SM3-exclude1-exempt1] PASSED [ 72%]
+tests/unit/test_weight_decay_exclude.py::test_fused_mlp_optimizer_update[SM3-exclude2-exempt2] PASSED [ 75%]
+tests/unit/test_weight_decay_exclude.py::test_dummy_optimizer_accepts_fully_exempt_pipeline_stage PASSED [ 78%]
+tests/unit/test_weight_decay_exclude.py::test_checkpoint_resume_checks_exclusions PASSED [ 81%]
+tests/unit/test_weight_decay_exclude.py::test_router_uses_selected_policy[SinkhornRouter] PASSED [ 83%]
+tests/unit/test_weight_decay_exclude.py::test_router_uses_selected_policy[TopKTokenChoiceRouter] PASSED [ 86%]
+tests/unit/test_weight_decay_exclude.py::test_model_exempts_listed_groups[untied] PASSED [ 89%]
+tests/unit/test_weight_decay_exclude.py::test_model_exempts_listed_groups[tied-pipeline] PASSED [ 91%]
+tests/unit/test_weight_decay_exclude.py::test_model_exempts_listed_groups[mup] PASSED [ 94%]
+tests/unit/test_weight_decay_exclude.py::test_model_exempts_listed_groups[rpe] PASSED [ 97%]
+tests/unit/test_parameterization.py::test_logit_change_transfers_across_width_and_depth PASSED [100%]
+
+=============================== warnings summary ===============================
+../../usr/local/lib/python3.10/dist-packages/wandb/analytics/sentry.py:90
+  /usr/local/lib/python3.10/dist-packages/wandb/analytics/sentry.py:90: SentryHubDeprecationWarning: `sentry_sdk.Hub` is deprecated and will be removed in a future major release. Please consult our 1.x to 2.x migration guide for details on how to migrate `Hub` usage to the new API: https://docs.sentry.io/platforms/python/migration/1.x-to-2.x
+    self.hub = sentry_sdk.Hub(client)
+
+tests/unit/test_weight_decay_exclude.py::test_validation[overrides0-None]
+  /tmp/weight-decay-zXB4VS/tests/conftest.py:43: UserWarning: Running test without verifying torch version, please provide an expected torch version with --torch_ver
+    warnings.warn(
+
+tests/unit/test_weight_decay_exclude.py::test_validation[overrides0-None]
+  /tmp/weight-decay-zXB4VS/tests/conftest.py:52: UserWarning: Running test without verifying cuda version, please provide an expected cuda version with --cuda_ver
+    warnings.warn(
+
+tests/unit/test_weight_decay_exclude.py::test_validation[overrides0-None]
+  <string>:8: PytestDeprecationWarning: A private pytest class or function was used.
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+-------------------- generated xml file: /results/unit.xml ---------------------
+======================= 37 passed, 4 warnings in 47.22s ========================

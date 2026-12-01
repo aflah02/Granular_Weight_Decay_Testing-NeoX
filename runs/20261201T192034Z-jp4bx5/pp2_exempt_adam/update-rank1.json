@@ -1,0 +1,12 @@
+{
+  "loss": 6.2815446853637695,
+  "changed": [],
+  "param_groups": [
+    3
+  ],
+  "master_group_sizes": [
+    0,
+    3
+  ],
+  "state_entries": 0
+}

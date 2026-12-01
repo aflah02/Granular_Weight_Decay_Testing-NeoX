@@ -1,0 +1,26 @@
+{
+  "moe-save": {
+    "exit": 0,
+    "seconds": 27.8
+  },
+  "moe-resume": {
+    "exit": 0,
+    "seconds": 21.8
+  },
+  "pp2-save": {
+    "exit": 1,
+    "seconds": 29.4
+  },
+  "pp2-resume": {
+    "exit": 1,
+    "seconds": 16.9
+  },
+  "zero3-save": {
+    "exit": 0,
+    "seconds": 16.8
+  },
+  "zero3-resume": {
+    "exit": 0,
+    "seconds": 16.9
+  }
+}

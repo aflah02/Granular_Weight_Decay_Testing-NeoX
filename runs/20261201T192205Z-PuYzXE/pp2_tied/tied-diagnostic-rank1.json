@@ -1,0 +1,8 @@
+{
+  "restore_output_table_max_abs_diff": 3.337860107421875e-05,
+  "loaded_table_equals_input_stage": false,
+  "next_update_output_table_max_abs_diff": 3.33636999130249e-05,
+  "loss": 6.229686737060547,
+  "uninterrupted_loss": 6.229686737060547,
+  "active_weights_and_optimizer": "PASS"
+}

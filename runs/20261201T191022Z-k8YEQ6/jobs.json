@@ -1,0 +1,62 @@
+{
+  "dense-save": {
+    "exit": 1,
+    "seconds": 17.5
+  },
+  "dense-resume": {
+    "exit": 1,
+    "seconds": 36.9
+  },
+  "pp2-save": {
+    "exit": 1,
+    "seconds": 11.9
+  },
+  "pp2-resume": {
+    "exit": 1,
+    "seconds": 16.8
+  },
+  "zero3-save": {
+    "exit": 1,
+    "seconds": 11.9
+  },
+  "zero3-resume": {
+    "exit": 1,
+    "seconds": 11.8
+  },
+  "tp2-save": {
+    "exit": 1,
+    "seconds": 11.9
+  },
+  "tp2-resume": {
+    "exit": 1,
+    "seconds": 16.9
+  },
+  "zero1-save": {
+    "exit": 0,
+    "seconds": 12.0
+  },
+  "zero1-resume": {
+    "exit": 0,
+    "seconds": 17.0
+  },
+  "zero2-save": {
+    "exit": 0,
+    "seconds": 11.3
+  },
+  "zero2-resume": {
+    "exit": 0,
+    "seconds": 11.5
+  },
+  "pp2_tied-save": {
+    "exit": 0,
+    "seconds": 16.6
+  },
+  "pp2_tied-resume": {
+    "exit": 1,
+    "seconds": 17.2
+  },
+  "compat-compat": {
+    "exit": 1,
+    "seconds": 12.0
+  }
+}

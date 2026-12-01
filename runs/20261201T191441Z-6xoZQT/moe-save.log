@@ -1,0 +1,176 @@
+[2026-12-01 19:14:49,299] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Unable to import Mamba kernels. Install them from our requirements/requirements-mamba.txt,     or directly from https://github.com/state-spaces/mamba
+For s3 checkpointing, please install boto3 either using requirements/requirements-s3.txt or https://github.com/boto/boto3
+For s3 checkpointing, please install hf_transfer either using requirements/requirements-s3.txt or https://github.com/huggingface/hf_transfer
+NeoXArgs.configure_distributed_args() using world size: 1 and model-parallel size: 1 
+> building CharLevelTokenizer tokenizer ...
+ > padded vocab (size: 512) with 0 dummy tokens (new size: 512)
+> initializing torch distributed ...
+[2026-12-01 19:14:56,142] [INFO] [comm.py:658:init_distributed] cdb=None
+[2026-12-01 19:14:56,144] [INFO] [comm.py:689:init_distributed] Initializing TorchBackend in DeepSpeed with backend nccl
+> initializing model parallel with size 1
+MPU DP: [0]
+MPU PP: [0]
+MPU MP: [0]
+[2026-12-01 19:14:56,158] [INFO] [checkpointing.py:1125:configure] Activation Checkpointing Information
+[2026-12-01 19:14:56,160] [INFO] [checkpointing.py:1126:configure] ----Partition Activations False, CPU CHECKPOINTING False
+[2026-12-01 19:14:56,160] [INFO] [checkpointing.py:1127:configure] ----contiguous Memory Checkpointing False with 2 total layers
+[2026-12-01 19:14:56,162] [INFO] [checkpointing.py:1128:configure] ----Synchronization False
+[2026-12-01 19:14:56,162] [INFO] [checkpointing.py:1129:configure] ----Profiling time in checkpointing False
+> setting random seeds to 1234 ...
+[2026-12-01 19:14:56,164] [INFO] [checkpointing.py:229:model_parallel_cuda_manual_seed] > initializing model parallel cuda seeds on global rank 0, model parallel rank 0, and data parallel rank 0 with model parallel seed: 3952 and data parallel seed: 1234
+make: Entering directory '/tmp/weight-decay-wKk09c/megatron/data'
+make: Nothing to be done for 'default'.
+make: Leaving directory '/tmp/weight-decay-wKk09c/megatron/data'
+ENV 2.3.0a0+ebedce2 0.16.5+0c91f204 NVIDIA H100 PCIe
+NeoXArgs.configure_distributed_args() using world size: 1 and model-parallel size: 1 
+> building CharLevelTokenizer tokenizer ...
+ > padded vocab (size: 512) with 0 dummy tokens (new size: 512)
+building GPT2 model ...
+SEED_LAYERS=False BASE_SEED=1234 SEED_FN=None
+Using topology: {ProcessCoord(pipe=0, data=0, model=0): 0}
+[2026-12-01 19:14:56,535] [INFO] [module.py:398:_partition_layers] Partitioning pipeline stages with method type:transformer|mlp
+stage=0 layers=7
+     0: EmbeddingPipe
+     1: _pre_transformer_block
+     2: ParallelTransformerLayerPipe
+     3: ParallelTransformerLayerPipe
+     4: _post_transformer_block
+     5: NormPipe
+     6: ParallelLinearPipe
+  loss: partial
+CASE save router_sinkhorn Traceback (most recent call last):
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 226, in main
+    run(name,phase)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 178, in run
+    eng,opt,sched=setup(name,a)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 118, in setup
+    return training.setup_model_and_optimizer(args,iteration=1 if args.load else None)[:3]
+  File "/tmp/weight-decay-wKk09c/megatron/training.py", line 1156, in setup_model_and_optimizer
+    model = get_model(neox_args=neox_args, use_cache=use_cache)
+  File "/tmp/weight-decay-wKk09c/megatron/training.py", line 921, in get_model
+    model = GPT2ModelPipe(
+  File "/tmp/weight-decay-wKk09c/megatron/model/gpt2_model.py", line 158, in __init__
+    super().__init__(
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/pipe/module.py", line 214, in __init__
+    self._build()
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/pipe/module.py", line 270, in _build
+    module = layer.build()
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/pipe/module.py", line 74, in build
+    return self.typename(*self.module_args, **self.module_kwargs)
+  File "/tmp/weight-decay-wKk09c/megatron/model/transformer.py", line 1311, in __init__
+    from megatron.model.moe import ParallelDroplessMoE
+  File "/tmp/weight-decay-wKk09c/megatron/model/moe.py", line 10, in <module>
+    import megablocks.ops
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/__init__.py", line 4, in <module>
+    from megablocks.layers.arguments import Arguments
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/layers/__init__.py", line 4, in <module>
+    from megablocks.layers.dmoe import dMoE
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/layers/dmoe.py", line 10, in <module>
+    from megablocks.layers import common, dmlp_registry, moe, mpu
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/layers/dmlp_registry.py", line 6, in <module>
+    from megablocks.layers import glu, mlp
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/layers/glu.py", line 11, in <module>
+    from megablocks.layers.mlp import (
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/layers/mlp.py", line 18, in <module>
+    class ScaleGradient(torch.autograd.Function):
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/layers/mlp.py", line 21, in ScaleGradient
+    @torch.amp.autocast_mode.custom_fwd(device_type='cuda')
+AttributeError: module 'torch.amp.autocast_mode' has no attribute 'custom_fwd'
+
+WARNING:root:NeoXArgs.calculate_derived() moe_router_type 'topk' does not apply a load balancing loss and is only intended for inference/eval. Training with it can silently produce a poorly balanced (misconfigured) MoE model. Use moe_router_type 'sinkhorn' for training.
+NeoXArgs.configure_distributed_args() using world size: 1 and model-parallel size: 1 
+> building CharLevelTokenizer tokenizer ...
+ > padded vocab (size: 512) with 0 dummy tokens (new size: 512)
+building GPT2 model ...
+SEED_LAYERS=False BASE_SEED=1234 SEED_FN=None
+Using topology: {ProcessCoord(pipe=0, data=0, model=0): 0}
+[2026-12-01 19:14:57,566] [INFO] [module.py:398:_partition_layers] Partitioning pipeline stages with method type:transformer|mlp
+stage=0 layers=7
+     0: EmbeddingPipe
+     1: _pre_transformer_block
+     2: ParallelTransformerLayerPipe
+     3: ParallelTransformerLayerPipe
+     4: _post_transformer_block
+     5: NormPipe
+     6: ParallelLinearPipe
+  loss: partial
+CASE save router_topk Traceback (most recent call last):
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 226, in main
+    run(name,phase)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 178, in run
+    eng,opt,sched=setup(name,a)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 118, in setup
+    return training.setup_model_and_optimizer(args,iteration=1 if args.load else None)[:3]
+  File "/tmp/weight-decay-wKk09c/megatron/training.py", line 1156, in setup_model_and_optimizer
+    model = get_model(neox_args=neox_args, use_cache=use_cache)
+  File "/tmp/weight-decay-wKk09c/megatron/training.py", line 921, in get_model
+    model = GPT2ModelPipe(
+  File "/tmp/weight-decay-wKk09c/megatron/model/gpt2_model.py", line 158, in __init__
+    super().__init__(
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/pipe/module.py", line 214, in __init__
+    self._build()
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/pipe/module.py", line 270, in _build
+    module = layer.build()
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/pipe/module.py", line 74, in build
+    return self.typename(*self.module_args, **self.module_kwargs)
+  File "/tmp/weight-decay-wKk09c/megatron/model/transformer.py", line 1311, in __init__
+    from megatron.model.moe import ParallelDroplessMoE
+  File "/tmp/weight-decay-wKk09c/megatron/model/moe.py", line 10, in <module>
+    import megablocks.ops
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/__init__.py", line 5, in <module>
+    from megablocks.layers.dmoe import ParallelDroplessMLP, dMoE
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/layers/__init__.py", line 4, in <module>
+    from megablocks.layers.dmoe import dMoE
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/layers/dmoe.py", line 10, in <module>
+    from megablocks.layers import common, dmlp_registry, moe, mpu
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/layers/dmlp_registry.py", line 6, in <module>
+    from megablocks.layers import glu, mlp
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/layers/glu.py", line 11, in <module>
+    from megablocks.layers.mlp import (
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/layers/mlp.py", line 18, in <module>
+    class ScaleGradient(torch.autograd.Function):
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/layers/mlp.py", line 21, in ScaleGradient
+    @torch.amp.autocast_mode.custom_fwd(device_type='cuda')
+AttributeError: module 'torch.amp.autocast_mode' has no attribute 'custom_fwd'
+
+Traceback (most recent call last):
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 237, in <module>
+    if __name__=="__main__": main()
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 235, in main
+    if failures: raise RuntimeError(f"Failed {phase}: {failures}")
+RuntimeError: Failed save: ['router_sinkhorn', 'router_topk']
+[2026-12-01 19:15:02,468] torch.distributed.elastic.multiprocessing.api: [ERROR] failed (exitcode: 1) local_rank: 0 (pid: 95) of binary: /usr/bin/python
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/run.py", line 816, in <module>
+    main()
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 347, in wrapper
+    return f(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/run.py", line 812, in main
+    run(args)
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/run.py", line 803, in run
+    elastic_launch(
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/launcher/api.py", line 135, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/launcher/api.py", line 268, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/checkout/logs/weight_decay_exclude_testing/worker.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-12-01_19:15:02
+  host      : 1a6c549e152a
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 95)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

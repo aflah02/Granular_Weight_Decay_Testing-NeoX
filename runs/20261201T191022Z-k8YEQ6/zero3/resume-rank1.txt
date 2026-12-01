@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 214, in main
+    run(name,phase)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 180, in run
+    eng,opt,sched=setup(name,a)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 120, in setup
+    return training.setup_model_and_optimizer(args,iteration=1 if args.load else None)[:3]
+  File "/tmp/weight-decay-tRTn4c/megatron/training.py", line 1161, in setup_model_and_optimizer
+    optimizer, param_groups = get_optimizer(model=model, neox_args=neox_args)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 116, in checked
+    rates=audit(model,neox_args,groups,name)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 106, in audit
+    assert any(hasattr(p,"ds_id") and len(p.ds_shape)==2 for p in params.values())
+AssertionError
+

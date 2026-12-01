@@ -1,0 +1,22 @@
+{
+  "mask_000-save": {
+    "exit": 1,
+    "seconds": 17.7
+  },
+  "mask_000-resume": {
+    "exit": 1,
+    "seconds": 12.1
+  },
+  "mask_127-save": {
+    "exit": 0,
+    "seconds": 17.0
+  },
+  "mask_127-resume": {
+    "exit": 0,
+    "seconds": 11.6
+  },
+  "unit": {
+    "exit": 0,
+    "seconds": 50.7
+  }
+}

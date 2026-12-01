@@ -1,0 +1,13 @@
+{
+  "loss": 6.2815446853637695,
+  "changed": [
+    "4.norm.weight",
+    "4.norm.bias",
+    "5.final_linear.weight"
+  ],
+  "param_groups": [
+    3
+  ],
+  "master_group_sizes": [],
+  "state_entries": 3
+}

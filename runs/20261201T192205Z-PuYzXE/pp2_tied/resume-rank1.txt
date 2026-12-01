@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 392, in main
+    run(name, phase)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 305, in run
+    diagnose_tied_table(path, ref, a, eng, opt, sched)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 365, in diagnose_tied_table
+    assert details.get("restore_output_table_max_abs_diff", 0) == 0, details
+AssertionError: {'restore_output_table_max_abs_diff': 3.337860107421875e-05, 'loaded_table_equals_input_stage': False, 'next_update_output_table_max_abs_diff': 3.33636999130249e-05, 'loss': 6.229686737060547, 'uninterrupted_loss': 6.229686737060547, 'active_weights_and_optimizer': 'PASS'}
+

@@ -1,0 +1,37 @@
+Traceback (most recent call last):
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 226, in main
+    run(name,phase)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 189, in run
+    first=step(name,a,eng,opt,sched,1)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 169, in step
+    met,skipped=training.train_step(args,Timers(False,None,None),batch(args,i),engine,opt,sched)
+  File "/tmp/weight-decay-qq4Zvr/megatron/training.py", line 1286, in train_step
+    reduced_loss = train_step_pipe(
+  File "/tmp/weight-decay-qq4Zvr/megatron/training.py", line 1383, in train_step_pipe
+    loss = model.train_batch(data_iter=data_iterator)
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/pipe/engine.py", line 389, in train_batch
+    self._exec_schedule(sched)
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/pipe/engine.py", line 1425, in _exec_schedule
+    self._exec_instr(**cmd.kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/pipe/engine.py", line 735, in _exec_forward_pass
+    outputs = super().forward(inputs)
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/utils/nvtx.py", line 20, in wrapped_fn
+    ret_val = func(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/engine.py", line 2001, in forward
+    loss = self.module(*inputs, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/pipe/module.py", line 372, in forward
+    x = func(forward_input)
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/pipe/module.py", line 365, in exec_func
+    inputs = layer(inputs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1511, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1520, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/tmp/weight-decay-qq4Zvr/megatron/model/transformer.py", line 1615, in forward
+    assert not isinstance(
+AssertionError: NormPipe should only receive a single tensor as input
+

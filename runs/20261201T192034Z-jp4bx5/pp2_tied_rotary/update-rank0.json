@@ -1,0 +1,27 @@
+{
+  "loss": 6.292601108551025,
+  "changed": [
+    "tied_modules.embed.word_embeddings.weight",
+    "2.input_layernorm.weight",
+    "2.input_layernorm.bias",
+    "2.attention.query_key_value.weight",
+    "2.attention.query_key_value.bias",
+    "2.attention.dense.weight",
+    "2.attention.dense.bias",
+    "2.post_attention_layernorm.weight",
+    "2.post_attention_layernorm.bias",
+    "2.mlp.linear1.weight",
+    "2.mlp.linear1.bias",
+    "2.mlp.linear2.weight",
+    "2.mlp.linear2.bias"
+  ],
+  "param_groups": [
+    12,
+    1
+  ],
+  "master_group_sizes": [
+    12,
+    1
+  ],
+  "state_entries": 13
+}

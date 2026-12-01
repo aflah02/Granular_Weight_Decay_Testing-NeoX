@@ -1,0 +1,69 @@
+{
+  "num_layers": 2,
+  "hidden_size": 64,
+  "num_attention_heads": 4,
+  "seq_length": 16,
+  "max_position_embeddings": 512,
+  "attention_config": [
+    [
+      [
+        "global"
+      ],
+      2
+    ]
+  ],
+  "pos_emb": "learned",
+  "no_weight_tying": true,
+  "precision": "fp32",
+  "pipe_parallel_size": 0,
+  "model_parallel_size": 1,
+  "tokenizer_type": "CharLevelTokenizer",
+  "user_script": "train.py",
+  "data_path": "fixed-token-fixture",
+  "pack_impl": "unpacked",
+  "optimizer": {
+    "type": "Adam",
+    "params": {
+      "lr": 0.002
+    }
+  },
+  "zero_optimization": {
+    "stage": 0
+  },
+  "weight_decay": 0.2,
+  "train_micro_batch_size_per_gpu": 1,
+  "gradient_accumulation_steps": 1,
+  "train_iters": 4,
+  "extra_save_iters": [
+    1
+  ],
+  "lr_decay_iters": 4,
+  "lr_decay_style": "constant",
+  "warmup": 0.0,
+  "norm": "layernorm",
+  "use_bias_in_norms": true,
+  "hidden_dropout": 0.0,
+  "attention_dropout": 0.0,
+  "checkpoint_activations": false,
+  "partition_activations": false,
+  "scaled_upper_triang_masked_softmax_fusion": false,
+  "scaled_masked_softmax_fusion": false,
+  "bias_gelu_fusion": false,
+  "bias_dropout_fusion": false,
+  "rope_fusion": false,
+  "layernorm_fusion": false,
+  "use_wandb": false,
+  "seed": 1234,
+  "log_interval": 1,
+  "weight_decay_exclude": [
+    "norms",
+    "biases",
+    "input_embeddings",
+    "position_embeddings",
+    "router"
+  ],
+  "moe_num_experts": 2,
+  "global_num_gpus": 1,
+  "save": "/results/mask_106/checkpoint",
+  "load": null
+}

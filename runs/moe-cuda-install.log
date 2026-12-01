@@ -1,0 +1,22 @@
+Collecting megablocks==0.7.0
+  Downloading megablocks-0.7.0.tar.gz (47 kB)
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting stanford-stk==0.7.1
+  Downloading stanford_stk-0.7.1.tar.gz (17 kB)
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: megablocks, stanford-stk
+  Building wheel for megablocks (pyproject.toml): started
+  Building wheel for megablocks (pyproject.toml): finished with status 'done'
+  Created wheel for megablocks: filename=megablocks-0.7.0-py3-none-any.whl size=51476 sha256=467108b0578bbc19dd10073e4de63a09f3d2b8285635c5fae74540bcef389cb5
+  Stored in directory: /tmp/.cache/pip/wheels/9a/dc/05/d99df66cbab300fd96bdbe19dbf26572416e487e32398ec696
+  Building wheel for stanford-stk (pyproject.toml): started
+  Building wheel for stanford-stk (pyproject.toml): finished with status 'done'
+  Created wheel for stanford-stk: filename=stanford_stk-0.7.1-py3-none-any.whl size=21609 sha256=56f24c1861e434501d0d8862252866cfac821f8c313f73ad98af9d85cc1c6111
+  Stored in directory: /tmp/.cache/pip/wheels/67/18/ce/70373e99ecdd75865845433c722a98754378b17d17652d8326
+Successfully built megablocks stanford-stk
+Installing collected packages: stanford-stk, megablocks
+
+Successfully installed megablocks-0.7.0 stanford-stk-0.7.1
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.

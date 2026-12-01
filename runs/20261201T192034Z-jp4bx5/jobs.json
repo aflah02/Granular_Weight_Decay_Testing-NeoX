@@ -1,0 +1,30 @@
+{
+  "pp2_exempt_adam-save": {
+    "exit": 1,
+    "seconds": 29.3
+  },
+  "pp2-save": {
+    "exit": 0,
+    "seconds": 16.9
+  },
+  "pp2-resume": {
+    "exit": 0,
+    "seconds": 22.0
+  },
+  "pp2_exempt_sgd-save": {
+    "exit": 0,
+    "seconds": 16.9
+  },
+  "pp2_exempt_sgd-resume": {
+    "exit": 0,
+    "seconds": 16.9
+  },
+  "pp2_tied_rotary-save": {
+    "exit": 0,
+    "seconds": 16.7
+  },
+  "pp2_tied_rotary-resume": {
+    "exit": 0,
+    "seconds": 16.9
+  }
+}

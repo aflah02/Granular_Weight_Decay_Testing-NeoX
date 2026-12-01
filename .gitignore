@@ -1,0 +1,17 @@
+# Training checkpoints, copied historical checkpoints, and in-memory state dumps.
+checkpoint/
+checkpoints/
+global_step*/
+runs/*/legacy-*/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# Installed CUDA extensions and Python caches are rebuilt by the local environment.
+moe_packages/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.so

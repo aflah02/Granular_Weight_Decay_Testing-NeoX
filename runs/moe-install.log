@@ -1,0 +1,23 @@
+Collecting grouped-gemm==0.1.6
+  Downloading grouped_gemm-0.1.6.tar.gz (978 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 978.2/978.2 kB 8.9 MB/s  0:00:00
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting megablocks==0.7.0
+  Downloading megablocks-0.7.0.tar.gz (47 kB)
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: grouped-gemm, megablocks
+  Building wheel for grouped-gemm (pyproject.toml): started
+  Building wheel for grouped-gemm (pyproject.toml): finished with status 'done'
+  Created wheel for grouped-gemm: filename=grouped_gemm-0.1.6-cp310-cp310-linux_x86_64.whl size=334348 sha256=f6f0142bfdce7750425a56f6a7cef2ae35e3c978fd6a4d605c53064455b3c788
+  Stored in directory: /tmp/.cache/pip/wheels/c8/76/fd/9bb4896969c408ddba6f849b3405f05bbf0a54dcce86180379
+  Building wheel for megablocks (pyproject.toml): started
+  Building wheel for megablocks (pyproject.toml): finished with status 'done'
+  Created wheel for megablocks: filename=megablocks-0.7.0-py3-none-any.whl size=51476 sha256=16630bcbbf611858b755a6821637316ae5cabe402ef046e6fdda1c5a44e4ce59
+  Stored in directory: /tmp/.cache/pip/wheels/9a/dc/05/d99df66cbab300fd96bdbe19dbf26572416e487e32398ec696
+Successfully built grouped-gemm megablocks
+Installing collected packages: grouped-gemm, megablocks
+
+Successfully installed grouped-gemm-0.1.6 megablocks-0.7.0
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.

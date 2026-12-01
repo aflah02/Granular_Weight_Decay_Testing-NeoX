@@ -1,0 +1,22 @@
+{
+  "dense-save": {
+    "exit": 124,
+    "seconds": 1200.1
+  },
+  "dense-resume": {
+    "exit": 124,
+    "seconds": 1200.1
+  },
+  "pp2-save": {
+    "exit": 124,
+    "seconds": 1200.1
+  },
+  "pp2-resume": {
+    "exit": 124,
+    "seconds": 1200.1
+  },
+  "zero3-save": {
+    "exit": 124,
+    "seconds": 1200.0
+  }
+}

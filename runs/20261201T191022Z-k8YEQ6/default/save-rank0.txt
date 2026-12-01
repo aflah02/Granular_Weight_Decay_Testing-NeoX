@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 214, in main
+    run(name,phase)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 179, in run
+    a=make_args(name,phase)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 46, in make_args
+    args=NeoXArgs.from_dict(cfg)
+  File "/tmp/weight-decay-tRTn4c/megatron/neox_arguments/arguments.py", line 577, in from_dict
+    return cls(**config)
+  File "<string>", line 329, in __init__
+  File "/tmp/weight-decay-tRTn4c/megatron/neox_arguments/arguments.py", line 411, in __post_init__
+    if not self.validate_values():
+  File "/tmp/weight-decay-tRTn4c/megatron/neox_arguments/arguments.py", line 1717, in validate_values
+    raise ValueError(error_message)
+ValueError: [91m[FAIL][0mNeoXArgs.validate_values() checkpoint_factor or extra_save_iters must be defined if save is defined
+

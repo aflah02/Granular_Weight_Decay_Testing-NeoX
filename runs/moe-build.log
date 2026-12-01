@@ -1,0 +1,51 @@
+megablocks-0.7.0/setup.py:16:    from torch.utils.cpp_extension import CUDA_HOME, BuildExtension, CUDAExtension
+megablocks-0.7.0/setup.py:94:# Only install CUDA extensions if available
+megablocks-0.7.0/setup.py:95:if 'cu' in torch.__version__ and CUDA_HOME is not None:
+megablocks-0.7.0/setup.py:98:    nvcc_flags = ['--ptxas-options=-v', '--optimize=2']
+megablocks-0.7.0/setup.py:100:    if os.environ.get('TORCH_CUDA_ARCH_LIST'):
+megablocks-0.7.0/setup.py:108:        nvcc_flags.append(f'--generate-code=arch=compute_{device_capability},code=sm_{device_capability}',)
+megablocks-0.7.0/setup.py:111:        CUDAExtension(
+megablocks-0.7.0/setup.py:117:                'nvcc': nvcc_flags,
+megablocks-0.7.0/setup.py:121:elif CUDA_HOME is None:
+megablocks-0.7.0/setup.py:123:        'Attempted to install CUDA extensions, but CUDA_HOME was None. ' +
+megablocks-0.7.0/setup.py:124:        'Please install CUDA and ensure that the CUDA_HOME environment ' +
+megablocks-0.7.0/setup.py:128:    warnings.warn('Warning: No CUDA devices; cuda code will not be compiled.')
+Processing ./megablocks-0.7.0
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+  /usr/local/lib/python3.10/dist-packages/setuptools/dist.py:765: BuildBackendWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: BSD License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+Building wheels for collected packages: megablocks
+  Building wheel for megablocks (pyproject.toml): started
+  Building wheel for megablocks (pyproject.toml): still running...
+  Building wheel for megablocks (pyproject.toml): finished with status 'done'
+  /usr/local/lib/python3.10/dist-packages/setuptools/dist.py:765: BuildBackendWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: BSD License
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+  Created wheel for megablocks: filename=megablocks-0.7.0-cp310-cp310-linux_x86_64.whl size=526443 sha256=9f8ec58ea343bd31ad71f88e6ca8ce2bab84b7d19ad3f6e19566ce3ce0009d81
+  Stored in directory: /tmp/pip-ephem-wheel-cache-kaxk48sp/wheels/63/0d/26/b0b20395e10cb08ca1e54f7e2915e99ec87cf25cf4ec8efa5f
+Successfully built megablocks
+Installing collected packages: megablocks
+Successfully installed megablocks-0.7.0
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.

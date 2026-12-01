@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 226, in main
+    run(name,phase)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 193, in run
+    checkpointing.save_checkpoint(a,1,eng,opt,sched)
+  File "/tmp/weight-decay-4pJSYD/megatron/checkpointing.py", line 382, in save_checkpoint
+    save_ds_checkpoint(iteration, model, neox_args)
+  File "/tmp/weight-decay-4pJSYD/megatron/checkpointing.py", line 236, in save_ds_checkpoint
+    model.save_checkpoint(neox_args.save, tag=tag, client_state=sd)
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/engine.py", line 3272, in save_checkpoint
+    self._checkpoint_tag_validation(tag)
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/engine.py", line 3223, in _checkpoint_tag_validation
+    dist.all_reduce(max_bhash, op=dist.ReduceOp.MAX)
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/comm/comm.py", line 117, in log_wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/comm/comm.py", line 502, in all_reduce
+    return cdb.all_reduce(tensor, op, group, async_op)
+  File "/usr/local/lib/python3.10/dist-packages/torch/_dynamo/eval_frame.py", line 417, in _fn
+    return fn(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/comm/torch.py", line 158, in all_reduce
+    return torch.distributed.all_reduce(tensor=tensor, op=op, group=group, async_op=async_op)
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/c10d_logger.py", line 75, in wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/distributed_c10d.py", line 2093, in all_reduce
+    work = group.allreduce([tensor], opts)
+torch.distributed.DistBackendError: NCCL communicator was aborted on rank 0. 
+

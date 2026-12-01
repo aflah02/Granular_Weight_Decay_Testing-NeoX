@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 234, in main
+    run(name,phase)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 199, in run
+    assert changed, f"rank {RANK} completed an optimizer step without updating any weights"
+AssertionError: rank 1 completed an optimizer step without updating any weights
+

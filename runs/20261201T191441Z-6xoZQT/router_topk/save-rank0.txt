@@ -1,0 +1,39 @@
+Traceback (most recent call last):
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 226, in main
+    run(name,phase)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 178, in run
+    eng,opt,sched=setup(name,a)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 118, in setup
+    return training.setup_model_and_optimizer(args,iteration=1 if args.load else None)[:3]
+  File "/tmp/weight-decay-wKk09c/megatron/training.py", line 1156, in setup_model_and_optimizer
+    model = get_model(neox_args=neox_args, use_cache=use_cache)
+  File "/tmp/weight-decay-wKk09c/megatron/training.py", line 921, in get_model
+    model = GPT2ModelPipe(
+  File "/tmp/weight-decay-wKk09c/megatron/model/gpt2_model.py", line 158, in __init__
+    super().__init__(
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/pipe/module.py", line 214, in __init__
+    self._build()
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/pipe/module.py", line 270, in _build
+    module = layer.build()
+  File "/usr/local/lib/python3.10/dist-packages/deepspeed/runtime/pipe/module.py", line 74, in build
+    return self.typename(*self.module_args, **self.module_kwargs)
+  File "/tmp/weight-decay-wKk09c/megatron/model/transformer.py", line 1311, in __init__
+    from megatron.model.moe import ParallelDroplessMoE
+  File "/tmp/weight-decay-wKk09c/megatron/model/moe.py", line 10, in <module>
+    import megablocks.ops
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/__init__.py", line 5, in <module>
+    from megablocks.layers.dmoe import ParallelDroplessMLP, dMoE
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/layers/__init__.py", line 4, in <module>
+    from megablocks.layers.dmoe import dMoE
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/layers/dmoe.py", line 10, in <module>
+    from megablocks.layers import common, dmlp_registry, moe, mpu
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/layers/dmlp_registry.py", line 6, in <module>
+    from megablocks.layers import glu, mlp
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/layers/glu.py", line 11, in <module>
+    from megablocks.layers.mlp import (
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/layers/mlp.py", line 18, in <module>
+    class ScaleGradient(torch.autograd.Function):
+  File "/checkout/logs/weight_decay_exclude_testing/moe_packages/megablocks/layers/mlp.py", line 21, in ScaleGradient
+    @torch.amp.autocast_mode.custom_fwd(device_type='cuda')
+AttributeError: module 'torch.amp.autocast_mode' has no attribute 'custom_fwd'
+

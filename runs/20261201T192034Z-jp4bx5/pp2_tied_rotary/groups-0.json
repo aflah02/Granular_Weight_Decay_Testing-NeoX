@@ -1,0 +1,15 @@
+{
+  "2.input_layernorm.weight": 0.2,
+  "2.input_layernorm.bias": 0.2,
+  "2.attention.query_key_value.weight": 0.2,
+  "2.attention.query_key_value.bias": 0.2,
+  "2.attention.dense.weight": 0.2,
+  "2.attention.dense.bias": 0.2,
+  "2.post_attention_layernorm.weight": 0.2,
+  "2.post_attention_layernorm.bias": 0.2,
+  "2.mlp.linear1.weight": 0.2,
+  "2.mlp.linear1.bias": 0.2,
+  "2.mlp.linear2.weight": 0.2,
+  "2.mlp.linear2.bias": 0.2,
+  "tied_modules.embed.word_embeddings.weight": 0.0
+}

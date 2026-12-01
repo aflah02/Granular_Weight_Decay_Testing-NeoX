@@ -1,0 +1,171 @@
+[2026-12-01 19:12:04,012] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2026-12-01 19:12:04,075] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Unable to import Mamba kernels. Install them from our requirements/requirements-mamba.txt,     or directly from https://github.com/state-spaces/mamba
+For s3 checkpointing, please install boto3 either using requirements/requirements-s3.txt or https://github.com/boto/boto3
+For s3 checkpointing, please install hf_transfer either using requirements/requirements-s3.txt or https://github.com/huggingface/hf_transfer
+Unable to import Mamba kernels. Install them from our requirements/requirements-mamba.txt,     or directly from https://github.com/state-spaces/mamba
+For s3 checkpointing, please install boto3 either using requirements/requirements-s3.txt or https://github.com/boto/boto3
+For s3 checkpointing, please install hf_transfer either using requirements/requirements-s3.txt or https://github.com/huggingface/hf_transfer
+WARNING:root:Outstanding DeepSpeed issue means that pp>0, zero1, and bf16 will break without fp32 grads
+WARNING:root:Outstanding DeepSpeed issue means that pp>0, zero1, and bf16 will break without fp32 grads
+NeoXArgs.configure_distributed_args() using world size: 2 and model-parallel size: 1 
+> building CharLevelTokenizer tokenizer ...
+ > padded vocab (size: 512) with 0 dummy tokens (new size: 512)
+> initializing torch distributed ...
+[2026-12-01 19:12:09,167] [INFO] [comm.py:658:init_distributed] cdb=None
+[2026-12-01 19:12:09,169] [INFO] [comm.py:689:init_distributed] Initializing TorchBackend in DeepSpeed with backend nccl
+> initializing model parallel with size 1
+MPU DP: [0, 1]
+MPU PP: [0]
+MPU PP: [1]
+MPU MP: [0]
+MPU MP: [1]
+[2026-12-01 19:12:09,187] [INFO] [checkpointing.py:1125:configure] Activation Checkpointing Information
+[2026-12-01 19:12:09,189] [INFO] [checkpointing.py:1126:configure] ----Partition Activations False, CPU CHECKPOINTING False
+[2026-12-01 19:12:09,191] [INFO] [checkpointing.py:1127:configure] ----contiguous Memory Checkpointing False with 2 total layers
+[2026-12-01 19:12:09,194] [INFO] [checkpointing.py:1128:configure] ----Synchronization False
+[2026-12-01 19:12:09,196] [INFO] [checkpointing.py:1129:configure] ----Profiling time in checkpointing False
+> setting random seeds to 1234 ...
+[2026-12-01 19:12:09,199] [INFO] [checkpointing.py:229:model_parallel_cuda_manual_seed] > initializing model parallel cuda seeds on global rank 0, model parallel rank 0, and data parallel rank 0 with model parallel seed: 3952 and data parallel seed: 1234
+make: Entering directory '/tmp/weight-decay-tRTn4c/megatron/data'
+[2026-12-01 19:12:09,314] [INFO] [comm.py:658:init_distributed] cdb=None
+ENV 2.3.0a0+ebedce2 0.16.5+0c91f204 NVIDIA H100 PCIe
+WARNING:root:Outstanding DeepSpeed issue means that pp>0, zero1, and bf16 will break without fp32 grads
+[2026-12-01 19:12:09,324] [INFO] [config.py:734:__init__] Config mesh_device None world_size = 2
+make: Nothing to be done for 'default'.
+make: Leaving directory '/tmp/weight-decay-tRTn4c/megatron/data'
+ENV 2.3.0a0+ebedce2 0.16.5+0c91f204 NVIDIA H100 PCIe
+WARNING:root:Outstanding DeepSpeed issue means that pp>0, zero1, and bf16 will break without fp32 grads
+NeoXArgs.configure_distributed_args() using world size: 2 and model-parallel size: 1 
+> building CharLevelTokenizer tokenizer ...
+ > padded vocab (size: 512) with 0 dummy tokens (new size: 512)
+building GPT2 model ...
+[2026-12-01 19:12:09,568] [INFO] [config.py:734:__init__] Config mesh_device None world_size = 2
+SEED_LAYERS=False BASE_SEED=1234 SEED_FN=None
+Using topology: {ProcessCoord(pipe=0, data=0, model=0): 0, ProcessCoord(pipe=0, data=1, model=0): 1}
+[2026-12-01 19:12:09,588] [INFO] [module.py:398:_partition_layers] Partitioning pipeline stages with method type:transformer|mlp
+stage=0 layers=7
+     0: EmbeddingPipe
+     1: _pre_transformer_block
+     2: ParallelTransformerLayerPipe
+     3: ParallelTransformerLayerPipe
+     4: _post_transformer_block
+     5: NormPipe
+     6: ParallelLinearPipe
+  loss: partial
+[2026-12-01 19:12:10,188] [INFO] [partition_parameters.py:348:__exit__] finished initializing model - num_params = 29, num_elems = 0.00B
+> weight decay groups:
+    decayed: 10 tensors, 163,840 parameters
+    exempt, input_embeddings: 1 tensor, 32,768 parameters
+    exempt, non_matrix: 18 tensors, 1,792 parameters
+Configuring Optimizer type: Adam with params: {'lr': 0.002}
+CASE resume zero3 Traceback (most recent call last):
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 214, in main
+    run(name,phase)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 180, in run
+    eng,opt,sched=setup(name,a)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 120, in setup
+    return training.setup_model_and_optimizer(args,iteration=1 if args.load else None)[:3]
+  File "/tmp/weight-decay-tRTn4c/megatron/training.py", line 1161, in setup_model_and_optimizer
+    optimizer, param_groups = get_optimizer(model=model, neox_args=neox_args)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 116, in checked
+    rates=audit(model,neox_args,groups,name)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 106, in audit
+    assert any(hasattr(p,"ds_id") and len(p.ds_shape)==2 for p in params.values())
+AssertionError
+
+Traceback (most recent call last):
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 225, in <module>
+    if __name__=="__main__": main()CASE
+ resume  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 221, in main
+ zero3 Traceback (most recent call last):
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 214, in main
+    run(name,phase)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 180, in run
+    eng,opt,sched=setup(name,a)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 120, in setup
+    return training.setup_model_and_optimizer(args,iteration=1 if args.load else None)[:3]
+  File "/tmp/weight-decay-tRTn4c/megatron/training.py", line 1161, in setup_model_and_optimizer
+    optimizer, param_groups = get_optimizer(model=model, neox_args=neox_args)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 116, in checked
+    rates=audit(model,neox_args,groups,name)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 106, in audit
+    assert any(hasattr(p,"ds_id") and len(p.ds_shape)==2 for p in params.values())
+AssertionError
+
+    if failures and WORLD>1: raise RuntimeError(status)Traceback (most recent call last):
+
+RuntimeError  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 225, in <module>
+: Traceback (most recent call last):
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 214, in main
+    run(name,phase)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 180, in run
+    eng,opt,sched=setup(name,a)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 120, in setup
+    return training.setup_model_and_optimizer(args,iteration=1 if args.load else None)[:3]
+  File "/tmp/weight-decay-tRTn4c/megatron/training.py", line 1161, in setup_model_and_optimizer
+    optimizer, param_groups = get_optimizer(model=model, neox_args=neox_args)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 116, in checked
+    rates=audit(model,neox_args,groups,name)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 106, in audit
+    assert any(hasattr(p,"ds_id") and len(p.ds_shape)==2 for p in params.values())
+AssertionError
+
+    if __name__=="__main__": main()
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 221, in main
+    if failures and WORLD>1: raise RuntimeError(status)
+RuntimeError: Traceback (most recent call last):
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 214, in main
+    run(name,phase)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 180, in run
+    eng,opt,sched=setup(name,a)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 120, in setup
+    return training.setup_model_and_optimizer(args,iteration=1 if args.load else None)[:3]
+  File "/tmp/weight-decay-tRTn4c/megatron/training.py", line 1161, in setup_model_and_optimizer
+    optimizer, param_groups = get_optimizer(model=model, neox_args=neox_args)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 116, in checked
+    rates=audit(model,neox_args,groups,name)
+  File "/checkout/logs/weight_decay_exclude_testing/worker.py", line 106, in audit
+    assert any(hasattr(p,"ds_id") and len(p.ds_shape)==2 for p in params.values())
+AssertionError
+
+[2026-12-01 19:12:12,470] torch.distributed.elastic.multiprocessing.api: [ERROR] failed (exitcode: 1) local_rank: 0 (pid: 1089) of binary: /usr/bin/python
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/run.py", line 816, in <module>
+    main()
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 347, in wrapper
+    return f(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/run.py", line 812, in main
+    run(args)
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/run.py", line 803, in run
+    elastic_launch(
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/launcher/api.py", line 135, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/launcher/api.py", line 268, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/checkout/logs/weight_decay_exclude_testing/worker.py FAILED
+------------------------------------------------------------
+Failures:
+[1]:
+  time      : 2026-12-01_19:12:12
+  host      : 6918f95fadcc
+  rank      : 1 (local_rank: 1)
+  exitcode  : 1 (pid: 1090)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-12-01_19:12:12
+  host      : 6918f95fadcc
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 1089)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

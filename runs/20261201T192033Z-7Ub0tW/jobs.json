@@ -1,0 +1,18 @@
+{
+  "gpt_masks-save": {
+    "exit": 0,
+    "seconds": 258.0
+  },
+  "gpt_masks-resume": {
+    "exit": 0,
+    "seconds": 197.1
+  },
+  "tied_masks-save": {
+    "exit": 0,
+    "seconds": 122.1
+  },
+  "tied_masks-resume": {
+    "exit": 0,
+    "seconds": 111.9
+  }
+}
